@@ -14,7 +14,7 @@ function Body() {
 
     try {
       
-      const response = await fetch("https://grant-writing-support-tool-1.onrender.com/api/grant", {
+      const response = await fetch("http://localhost:5001/api/grant", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...data, transcription }),
